@@ -808,5 +808,14 @@
     "url": "https://raw.githack.com/SnakierdoorCode/GAMES/main/Ports/OneMorepack/index.html",
     "credit": "Musashi for porting",
     "description": "You told yourself you'd stop at one. You will not stop at one."
+  },
+  {
+    "name": "Settler's Domain",
+    "featured": false,
+    "type": "port",
+    "image": "https://cdn.jsdelivr.net/gh/SnakierdoorCode/TheUniversalStashSite@main/Icons/SettlersDomain.png",
+    "url": "https://raw.githack.com/SnakierdoorCode/GAMES/main/Ports/SettlersDomain/index.html",
+    "credit": "Musashi for porting",
+    "description": "Settler's Domain is a strategy game about building a new settlement in unknown lands. Grow your population, explore the map, and contend with other settlements while keeping your settlers alive."
   }
 ]
