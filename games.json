@@ -799,5 +799,14 @@
     "url": "https://raw.githack.com/SnakierdoorCode/GAMES/main/Ports/LaundrySimulator/index.html",
     "credit": "Musashi for porting",
     "description": "A point-and-click time-management game where cats rule and laundry is big business. Laundrocorp's cattorneys are pressuring your fledgling laundromat to fold"
+  },
+  {
+    "name": "One More Pack",
+    "featured": false,
+    "type": "port",
+    "image": "https://cdn.jsdelivr.net/gh/SnakierdoorCode/TheUniversalStashSite@main/Icons/OneMorePack.png",
+    "url": "https://raw.githack.com/SnakierdoorCode/GAMES/main/Ports/OneMorepack/index.html",
+    "credit": "Musashi for porting",
+    "description": "You told yourself you'd stop at one. You will not stop at one."
   }
 ]
